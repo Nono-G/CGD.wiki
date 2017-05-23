@@ -1,0 +1,3 @@
+Le visualisateur est composé d'un serveur local (NodeJS) qui envoie des pages vers un navigateur web. Il était nécessaire de passer par un serveur, le navigateur n'ayant pas accès aux fichiers locaux (sauf action manuelle de l'utilisateur, mais cela était très fastidieux). Le serveur répond à deux routes : "g/n" par requête GET, où n est un nombre entier, et "g/n" par requête POST.
+La requête POST (envoi de formulaire) contient les positions actuelles des noeuds, et les paramètres courants de la visualisation pour que ceux-ci soient conservés d'une page à  l'autre, donc d'une étape de la dynamique à l'autre.
+Le navigateur exécute un script basé sur l'API D3JS pour animer les éléments de l'image SVG qui représentent les sommets et arêtes du graphe
